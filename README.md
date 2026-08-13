@@ -13,7 +13,11 @@ the validation verdict attached. A human gate would sit before real publish.
 **Run:** `python run.py` (needs Claude Code CLI installed; agents run headless
 via `claude -p`).
 
-**Honest note:** on its first real run the validator FAILED the curator's
-draft: one pick's summary asserted facts absent from the source (exactly the
-failure mode the second agent exists to catch). Output preserved verbatim in
-`reads.md`.
+**Honest iteration log:** run 1, the validator FAILED the curator's draft:
+one pick's summary asserted facts absent from the source (invented "frontier
+class release" claims about a bare model listing), exactly the failure mode
+the second agent exists to catch. Fix: constrained the curator to
+title-supported facts only, with relevance framed as questions rather than
+invented claims. Run 2: pass, with the validator confirming hedged framing
+and noting it correctly skipped engineer-bait candidates. Current `reads.md`
+is the run-2 output.

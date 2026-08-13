@@ -22,7 +22,10 @@ CAIOs and CIOs. From these Hacker News front-page stories, select the 4 most
 relevant to TECH EXECUTIVES (budget, org design, AI strategy, risk), NOT
 engineer-only interest. For each: the title, the url, and a one-line summary
 through the executive lens (what a board or C-suite reader should take from it).
-Output as a markdown list. Do not invent stories or urls.
+Output as a markdown list. Do not invent stories or urls. Summaries may only
+state facts supported by the story title and points; frame relevance as a
+question or angle, never as invented facts. Style: no em dashes, plain
+punctuation only.
 STORIES:
 {stories}""")
 
@@ -36,7 +39,7 @@ DRAFT:
 STORIES:
 {stories}""")
 
-out = (f"# This Week's Reads — auto-draft {datetime.date.today()}\n\n{draft}\n\n"
+out = (f"# This Week's Reads: auto-draft {datetime.date.today()}\n\n{draft}\n\n"
        f"---\n## Validation report (agent 2)\n```json\n{verdict}\n```\n\n"
        f"*Demo built live during a 40-min assessment. Agent 1 = curator, "
        f"agent 2 = adversarial validator; a human gate would sit before publish.*")
